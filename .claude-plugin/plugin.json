@@ -1,0 +1,15 @@
+{
+  "name": "plugin-security",
+  "description": "Threats classified with STRIDE, and verifiable requirements at ASVS 5 level 2 unless the product sets another.",
+  "version": "0.0.1",
+  "author": {
+    "name": "d-mente"
+  },
+  "license": "MIT",
+  "keywords": [
+    "asvs",
+    "stride",
+    "threat-model"
+  ],
+  "repository": "https://github.com/ADRenaline-Suite/plugin-security"
+}

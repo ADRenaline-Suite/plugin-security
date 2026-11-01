@@ -1,0 +1,14 @@
+---
+description: A requirement says how it is checked. The scenario, the architecture style, and the legal basis stay in their plugins.
+alwaysApply: true
+---
+
+# A requirement can be checked
+
+Default level is ASVS 5.0.0 L2 (30 May 2025). Identifiers are the 5.0.0 identifiers, not 4.0.3. ASVS 5 dropped the requirement to 'do threat modeling' and kept documented security decisions that a verifier can check. STRIDE still names what can go wrong. Each threat closes on an ASVS requirement or on an accepted risk the person accepted.
+
+A scanner is not verification. The requirement names the evidence: source, configuration, or a test. Business and authorization rules are not covered by a generic scanner.
+
+`plugin-qa-engineer` writes the scenario that exercises the requirement. This plugin does not run it. A role such as administrador, residente, or vigilante is written only when the person named it for that subject. It is not a universal list.
+
+Read the LLM piece only when the product already calls a language model.

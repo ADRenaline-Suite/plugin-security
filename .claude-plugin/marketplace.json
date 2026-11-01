@@ -1,0 +1,16 @@
+{
+  "name": "plugin-security",
+  "owner": {
+    "name": "ADRenaline Suite"
+  },
+  "plugins": [
+    {
+      "name": "plugin-security",
+      "source": "./",
+      "description": "Threats classified with STRIDE, and verifiable requirements at ASVS 5 level 2 unless the product sets another."
+    }
+  ],
+  "metadata": {
+    "description": "Marketplace with the Security plugin."
+  }
+}
