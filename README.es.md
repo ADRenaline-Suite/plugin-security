@@ -41,6 +41,8 @@ Portable, para cualquier agente que siga [Agent Skills](https://agentskills.io/s
 
 Cursor y Claude Code: los commands de arriba. En Cursor, `/sec-stride`. En Claude Code, `/plugin-security:sec-stride`.
 
+- Un agente, `plugin-security`. Sigue los skills de este plugin y dice cuándo pedir otro plugin. El método se queda en el skill.
+
 Solo Cursor: las rules `output-folder`, `requirement-is-verifiable`. Claude Code no carga rules. Las mismas restricciones están en los skills.
 
 ## Instalar

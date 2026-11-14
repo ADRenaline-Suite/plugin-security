@@ -1,6 +1,6 @@
 ---
 name: sec-help
-description: "ADRenaline. Help: catalog of plugin-security (skills, rules, commands)."
+description: "ADRenaline. Help: catalog of plugin-security (skills, rules, commands, agents)."
 ---
 
 # Help — ADRenaline Security
@@ -36,6 +36,10 @@ Keep the section headings, in this order: Plugin, Commands, Skills, Rules, then 
 
 - [**output-folder**](https://github.com/ADRenaline-Suite/plugin-security/blob/main/rules/output-folder.mdc) — Every file goes in `adrenaline/security/` (or in `outputDirs["plugin-security"]` of `.cursor/adrenaline.json`). The artifact follows the language of the request.
 - [**requirement-is-verifiable**](https://github.com/ADRenaline-Suite/plugin-security/blob/main/rules/requirement-is-verifiable.mdc) — A requirement says how it is checked. The scenario, the architecture style, and the legal basis stay in their plugins.
+
+## Agents
+
+- [**plugin-security**](https://github.com/ADRenaline-Suite/plugin-security/blob/main/agents/plugin-security.md) — Use when the request asks to classify one threat or to write a verifiable security requirement.
 
 ## Output
 
